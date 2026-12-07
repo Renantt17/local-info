@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react'
 import Header from './components/Header'
 import ClimaAtual from './components/ClimaAtual'
+import Icones from './components/Icones'
 import Previsao from './components/Previsao'
 import Sobre from './components/Sobre'
 import Footer from './components/Footer'
@@ -143,6 +144,8 @@ function App() {
 
   return (
     <>
+      <Icones />
+
       <Header periodo={periodo.descricao} />
 
       <main className="container">

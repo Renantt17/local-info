@@ -15,6 +15,10 @@ function Previsao({ dias }) {
               })}
             </h4>
 
+            <svg className="icone-dia" aria-hidden="true">
+              <use href={`#icone-${dia.icone}`} />
+            </svg>
+
             <p className="condicao-dia">{dia.descricao}</p>
             <p className="maxima">Máx. {dia.maxima} °C</p>
             <p className="minima">Mín. {dia.minima} °C</p>
