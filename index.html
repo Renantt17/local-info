@@ -1,127 +1,13 @@
-
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <title>Clima e Sol</title>
-    <meta name="description" content="Consulte a previsão do tempo da sua região, temperatura, condições climáticas, nascer e pôr do sol.">
-    <link rel="icon" type="image/svg+xml" href="imagens/favicon.jpg">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/scripts.js" defer></script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Consulte a previsão do tempo, temperatura e horários do nascer e pôr do sol da sua região.">
-    <title>Clima & Sol</title>
-</head>
-<body>
-    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
-
-        <symbol id="icone-sol" viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2 M12 20v2 M4.93 4.93l1.42 1.42 M17.65 17.65l1.42 1.42 M2 12h2 M20 12h2 M4.93 19.07l1.42-1.42 M17.65 6.35l1.42-1.42"/>
-        </symbol>
-
-        <symbol id="icone-sol-nuvem" viewBox="0 0 24 24">
-            <circle cx="16" cy="7" r="3"/>
-            <path d="M16 1v2 M22 7h-2 M5 17a4 4 0 0 1 1-7.87A6 6 0 0 1 17 11h1a4 4 0 0 1 0 8H6a4 4 0 0 1-1-2z"
-                fill="#F0EDF9"/>
-        </symbol>
-
-        <symbol id="icone-nuvem" viewBox="0 0 24 24">
-            <path d="M5 19a4 4 0 0 1 1-7.87A6 6 0 0 1 17 11h1a4 4 0 0 1 0 8H5z"/>
-        </symbol>
-
-        <symbol id="icone-neblina" viewBox="0 0 24 24">
-            <path d="M5 14a4 4 0 0 1 1-7.87A6 6 0 0 1 17 6h1a4 4 0 0 1 0 8H5z M3 18h18 M6 22h12"/>
-        </symbol>
-
-        <symbol id="icone-chuva" viewBox="0 0 24 24">
-            <path d="M5 15a4 4 0 0 1 1-7.87A6 6 0 0 1 17 7h1a4 4 0 0 1 0 8H5z M8 18l-1 3 M14 18l-1 3 M20 18l-1 3"/>
-        </symbol>
-
-        <symbol id="icone-neve" viewBox="0 0 24 24">
-            <path d="M5 13a4 4 0 0 1 1-7.87A6 6 0 0 1 17 5h1a4 4 0 0 1 0 8H5z M8 17v4 M6 19h4 M15 17v4 M13 19h4"/>
-        </symbol>
-
-        <symbol id="icone-tempestade" viewBox="0 0 24 24">
-            <path d="M5 14a4 4 0 0 1 1-7.87A6 6 0 0 1 17 6h1a4 4 0 0 1 0 8H5z M13 14l-3 5h4l-2 4"/>
-        </symbol>
-
-    </svg>
-
-
-    <header>
-        <div class="container">
-            <h1>Clima & Sol</h1>
-            <p>O tempo da sua região, em um só lugar.</p>
-        </div>
-    </header>
-
-    <main class="container">
-
-        <section class="consulta">
-            <h2>Previsão do tempo</h2>
-            <p>Descubra as condições climáticas da sua região.</p>
-
-            <button id="btn-localizacao">
-                Consultar minha localização
-            </button>
-
-            <div id="resultado" aria-live="polite">
-                <p>As informações do clima aparecerão aqui.</p>
-            </div>
-        </section>
-
-        <aside class="publicidade">
-            <p>Espaço reservado para publicidade.</p>
-        </aside>
-
-        <section class="sobre">
-            <h2>Sobre o Clima & Sol</h2>
-
-            <p>
-                O Clima & Sol reúne informações meteorológicas da sua região
-                em um só lugar, facilitando o planejamento das atividades do dia.
-            </p>
-
-            <h3>Como utilizar</h3>
-            <p>
-                Clique em "Consultar minha localização" e permita o acesso
-                à localização pelo navegador. O sistema buscará automaticamente
-                as condições meteorológicas da sua região.
-            </p>
-
-            <h3>Entenda as informações</h3>
-            <ul>
-                <li><strong>Temperatura:</strong> temperatura atual do ambiente.</li>
-                <li><strong>Sensação térmica:</strong> como a temperatura é percebida.</li>
-                <li><strong>Umidade:</strong> quantidade de umidade presente no ar.</li>
-                <li><strong>Vento:</strong> velocidade do vento na região.</li>
-                <li><strong>Previsão:</strong> temperaturas máximas e mínimas dos próximos cinco dias.</li>
-                <li><strong>Nascer e pôr do sol:</strong> horários previstos para o início e o fim do período de luz solar.</li>
-            </ul>
-
-            <h3>Dicas de uso</h3>
-            <p>
-                Consulte a previsão antes de planejar atividades ao ar livre
-                e acompanhe as mudanças nas condições meteorológicas ao longo
-                dos próximos dias.
-            </p>
-
-            <p>
-                As informações são obtidas por serviços externos de meteorologia
-                e podem sofrer atualizações.
-            </p>
-        </section>
-    </main>
-
-    <footer>
-        <p>Desenvolvido como projeto acadêmico de Web 1.</p>
-        <p>
-            <a href="https://renantt17.github.io/site-pessoal/03-mobile-first/" target="_blank">
-                Meu site pessoal
-            </a>
-        </p>
-    </footer>
-
-</body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>local-info</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

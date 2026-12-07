@@ -1,41 +1,16 @@
-# local-info
+# React + Vite
 
-Desenvolvimento de um serviço web de previsão do tempo baseado na localização atual do usuário, utilizando HTML, CSS e JavaScript.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Clima & Sol
+Currently, two official plugins are available:
 
-O Clima & Sol permite consultar as condições meteorológicas da região do usuário, apresentando informações sobre temperatura, sensação térmica, umidade, velocidade do vento, previsão para os próximos dias e horários do nascer e pôr do sol.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-**Acesse:** https://renantt17.github.io/local-info/
+## React Compiler
 
-## Funcionalidades
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-- Identificação da localização atual do usuário.
-- Consulta das condições meteorológicas.
-- Previsão do tempo para os próximos 5 dias.
-- Exibição dos horários do nascer e pôr do sol.
-- Ícones representativos das condições climáticas.
-- Tema visual dinâmico conforme o período do dia.
-- Armazenamento da última consulta com LocalStorage.
-- Interface responsiva.
+## Expanding the ESLint configuration
 
-## Tecnologias
-
-- HTML5
-- CSS3
-- JavaScript
-- Geolocation API
-- LocalStorage
-- Fetch API
-
-## APIs utilizadas
-
-- Open-Meteo: consulta de dados meteorológicos e previsão do tempo.
-- BigDataCloud: identificação da localização a partir das coordenadas geográficas.
-
-## Execução
-
-1. Clone o repositório.
-2. Abra a pasta do projeto no VS Code.
-3. Execute o arquivo `index.html` com a extensão Live Server.
-4. Permita o acesso à localização pelo navegador.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
