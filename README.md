@@ -1,16 +1,83 @@
-# React + Vite
+# Clima & Sol
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web de previsão meteorológica baseada na localização atual do usuário, desenvolvida inicialmente com HTML, CSS e JavaScript e posteriormente migrada para React.
 
-Currently, two official plugins are available:
+## Aplicação
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O Clima & Sol permite consultar as condições meteorológicas da região do usuário, apresentando temperatura, sensação térmica, umidade, velocidade do vento, previsão para os próximos dias e horários do nascer e pôr do sol.
 
-## React Compiler
+**Acesse:** https://renantt17.github.io/local-info/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades
 
-## Expanding the ESLint configuration
+- Identificação da localização atual do usuário.
+- Consulta das condições meteorológicas.
+- Previsão do tempo para os próximos 5 dias.
+- Exibição dos horários do nascer e pôr do sol.
+- Ícones representativos das condições climáticas.
+- Tema visual dinâmico conforme o período do dia.
+- Armazenamento da última consulta com LocalStorage.
+- Interface responsiva.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologias
+
+- React
+- JavaScript
+- JSX
+- Vite
+- HTML5
+- CSS3
+- Geolocation API
+- Fetch API
+- LocalStorage
+
+## Organização do projeto
+
+- `src/components/`: componentes da interface.
+- `src/App.jsx`: componente principal, estados e lógica da aplicação.
+- `src/main.jsx`: ponto de entrada do React.
+- `css/style.css`: estilos da aplicação.
+- `js/scripts.js`: implementação original em JavaScript puro.
+
+## Conceitos React utilizados
+
+- Componentização.
+- Props para comunicação entre componentes.
+- `useState` para gerenciamento de estado.
+- `useEffect` para efeitos e atualização do tema.
+- Renderização condicional.
+- Renderização de listas com `map`.
+- Consumo de APIs com `fetch` e `async/await`.
+
+## APIs utilizadas
+
+- Open-Meteo: consulta de dados meteorológicos e previsão do tempo.
+- BigDataCloud: identificação da localização a partir das coordenadas geográficas.
+
+## Execução local
+
+1. Clone o repositório.
+2. Acesse a pasta do projeto.
+3. Instale as dependências:
+
+   `npm install`
+
+4. Inicie o servidor:
+
+   `npm run dev`
+
+5. Acesse o endereço apresentado pelo Vite.
+
+## Build de produção
+
+Para gerar a versão de produção:
+
+`npm run build`
+
+## Publicação
+
+A aplicação é publicada no GitHub Pages por meio do GitHub Actions, utilizando a branch `react`.
+
+## Apresentação
+
+**Vídeo:**
